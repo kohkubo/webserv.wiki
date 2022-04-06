@@ -103,6 +103,6 @@ curl www.example.com -i
 curl www.example.com -I
 ## リクエストヘッダーを出力　-v
 curl www.example.com -v
-## ヘッダー情報のみ抽出 (全ての出力から'>'で始まるとこだけ表示)
+## ヘッダー情報のみ抽出 (全ての出力から'>'で始まる行のみ表示)
 curl example.com -v 2>&1 | grep -E '^>'
 ```
