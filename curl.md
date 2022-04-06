@@ -103,4 +103,6 @@ curl www.example.com -i
 curl www.example.com -I
 ## リクエストヘッダーを出力　-v
 curl www.example.com -v
+## ヘッダー情報のみ抽出
+curl example.com -v 2>&1 | grep -E '^>'
 ```
