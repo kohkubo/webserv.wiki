@@ -7,3 +7,7 @@ RFC自体を検索する
 検索用のサイトはあるが特別わかりやすいわけではないのでgoogle検索でも良さそう  
 [IETF datatracker](https://datatracker.ietf.org/)上のRFC文書は最新版がある場合は最新版へのリンクが貼ってあるので良い  
 該当のRFCが分かってから日本語検索してみる  
+
+現状わかっている参考RFC  
+[CGIについて](https://tex2e.github.io/rfc-translater/html/rfc3875.html)  
+[HTTPについて](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)
