@@ -10,8 +10,8 @@
 https://datatracker.ietf.org/doc/html/rfc2616 のサイトにあるRFCは最新版へのリンクが貼ってあるので良い  
 該当のRFCが分かってから日本語検索するでもいいかも  
 
-現状わかっている参考RFC  
+- 現状わかっている参考RFC  
 [CGIについて](https://tex2e.github.io/rfc-translater/html/rfc3875.html)  
-[HTTPについて(最新版ではないけど日本語なので)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)  
+[HTTP1.1について(最新版ではないけど日本語なので概要は掴みやすい)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)  
 
 
