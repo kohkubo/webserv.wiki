@@ -10,4 +10,4 @@ RFC自体を検索する
 
 現状わかっている参考RFC  
 [CGIについて](https://tex2e.github.io/rfc-translater/html/rfc3875.html)  
-[HTTPについて(最新版ではない)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)
+[HTTPについて(最新版ではないけど日本語なので)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)
