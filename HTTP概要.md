@@ -1,4 +1,4 @@
-参考までにnotionのまとめたやつ貼っておきます [ネットワークはなぜ繋がるのか](https://cultured-cesium-f95.notion.site/341ca7306ad844a3b2367aadbb81dc46)
+参考までにnotionのまとめたやつ貼っておきます。 [ネットワークはなぜ繋がるのか](https://cultured-cesium-f95.notion.site/341ca7306ad844a3b2367aadbb81dc46)
 
 下記の内容は後々コードに移すかもです〜
 
