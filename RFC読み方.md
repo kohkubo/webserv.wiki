@@ -15,6 +15,10 @@ https://datatracker.ietf.org/doc/html/rfc2616 のサイトにあるRFCは最新�
 [HTTP1.1について(最新版ではないけど日本語なので概要は掴みやすい)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)  
 
 - HTTP1.1 RFC 日本語訳
-（
-
+[RFC 7230](https://tex2e.github.io/rfc-translater/html/rfc7230.html)
+[RFC 7231](https://tex2e.github.io/rfc-translater/html/rfc7231.html)
+[RFC 7232](https://tex2e.github.io/rfc-translater/html/rfc7232.html)
+[RFC 7233](https://tex2e.github.io/rfc-translater/html/rfc7233.html)
+[RFC 7234](https://tex2e.github.io/rfc-translater/html/rfc7234.html)
+[RFC 7235](https://tex2e.github.io/rfc-translater/html/rfc7235.html)
 
