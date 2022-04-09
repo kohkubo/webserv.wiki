@@ -14,4 +14,7 @@ https://datatracker.ietf.org/doc/html/rfc2616 のサイトにあるRFCは最新�
 [CGIについて](https://tex2e.github.io/rfc-translater/html/rfc3875.html)  
 [HTTP1.1について(最新版ではないけど日本語なので概要は掴みやすい)](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)  
 
+- HTTP1.1 RFC 日本語訳
+（
+
 
