@@ -31,7 +31,7 @@ int main() {
   std::cout << buf << std::endl;
   close(fd[0]);
 
-  int status;
+  int status;　// statusによって、動きを変える必要があるらしい。
   if (waitpid(pid, &status, 0) == -1) {
     std::cout << "waitpid() failed." << std::endl;
     return -1;
