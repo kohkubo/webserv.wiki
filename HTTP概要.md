@@ -2,21 +2,26 @@
 
 # メッセージ形式
 参考: [RFC7230](https://tex2e.github.io/rfc-translater/html/rfc7230.html)  
-記法: [ABNF](https://ja.wikipedia.org/wiki/ABNF)
-```
-- HTTP メッセージ全体の文法
-HTTP-message	　= start-line *( header-field CRLF ) CRLF [ message-body ]
+記法: [ABNF](https://ja.wikipedia.org/wiki/ABNF)  
 
+- HTTP メッセージ全体の文法
+```
+HTTP-message	= start-line *( header-field CRLF ) CRLF [ message-body ]
+```
 
 - start-line
+```
 start-line	= request-line / status-line
+```
 
-- start-line: request
+- リクエストのstart-line
+```
 request-line	= method SP request-target SP HTTP-version CRLF
 method		= token
 token		= 1*tchar
 tchar		= "!" / "#" / "$" / "%" / "&" / "'" / "*" / "+" / "-" / "." / "^" / "_" / "`" / "|" / "~" / DIGIT / ALPHA ; any VCHAR, except delimiters
-
+```
+```
 - start-line: response
 status-line	= HTTP-version SP status-code SP reason-phrase CRLF
 status-code 	= 3DIGIT
