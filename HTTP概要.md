@@ -47,3 +47,24 @@ OWS		= *( SP / HTAB ) ; optional whitespace
 ```
 message-body 　　　　　　= *OCTET
 ```
+
+### chromeブラウザからlocalhost:5001へアクセスした際のリクエスト(デベロッパーツールで確認)
+```
+GET / HTTP/1.1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-US,en;q=0.9,ja;q=0.8
+Cache-Control: max-age=0
+Connection: keep-alive
+Cookie: pma_lang=en; phpMyAdmin=a6fd74e7bc7c998e23c0bb327e685089
+Host: localhost:5001
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Sec-Fetch-User: ?1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.75 Safari/537.36
+sec-ch-ua: " Not A;Brand";v="99", "Chromium";v="100", "Google Chrome";v="100"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "macOS"
+```
