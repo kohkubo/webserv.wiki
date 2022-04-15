@@ -49,7 +49,7 @@ message-body 　　　　　　= *OCTET
 ```
 
 ### localhost:5001へのリクエスト中身
-- chromeブラウザからlocalhost:5001へアクセスした際のリクエスト(デベロッパーツールで確認)
+- chromeブラウザからlocalhost:5001へアクセスした際のリクエスト
 ```
 GET / HTTP/1.1
 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
