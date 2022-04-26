@@ -11,9 +11,10 @@ server {
 	listen 127.0.0.1:80;
 	// IPとportを指定。portのみでも可。IPが省略されたときサーバーはすべてのアドレスをlistenする。
 	
-	server_name example.com example.net;
+	server_name example.com;
 	// httpリクエストのHostヘッダーと比較する
-	// 複数設定可。もし空の場合、server_nameは空になる。"_"はcatch_all。wildcardなしで想定
+	// 現状複数設定を許可しない方向で。
+        // もし空の場合、server_nameは空になる。"_"はcatch_all。wildcardなしで想定
 
 	client_max_body_size 10m;
 	// clientのボディサイズの制限
@@ -40,7 +41,7 @@ server {
 		// 提供するファイルの指定。uri/hoge/index.htmlは/tmp/www/index.htmlになる。
 
 		index index.php index.html;
-		// 	locationのuri(/hoge/のみ)でのリクエストに応答するファイルを指定する。リストの最後は絶対パスも可。
+		// locationのuri(/hoge/のみ)でのリクエストに応答するファイルを指定する。リストの最後は絶対パスも可。
 
 		autoindex on;
 		// indexの指定がないときディレクトリの内容をレスポンスとして返す。
