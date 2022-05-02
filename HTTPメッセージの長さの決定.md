@@ -2,7 +2,7 @@
 [https://tex2e.github.io/rfc-translater/html/rfc7230.html](https://tex2e.github.io/rfc-translater/html/rfc7230.html)
 から抜粋、編集
 
-3.2.4 フィールド解析
+### 3.2.4 フィールド解析
 
 httpメッセージはここのヘッダーフィールド名に関わらず、共通のアルゴリズムで解析される。\
 フィールドの値はメッセージ解釈の後の段階（通常はメッセージのヘッダーセクション全体が処理された後）まで解析されない。\
@@ -12,7 +12,7 @@ httpメッセージはここのヘッダーフィールド名に関わらず、�
 その後、各フィールドに対するパーサーによってフィールド値が解釈される。）
 
 
-3.3　メッセージボディ
+### 3.3　メッセージボディ
 
 httpメッセージのbodyは、リクエスト、レスポンスの[ペイロードボディ](https://developer.mozilla.org/ja/docs/Glossary/Payload_body)を運ぶために使用される。\
 Transfer-Encodingヘッダーで指定されるコーディングが適用されていない限り、メッセージのbodyとペイロードボディは同じものになる。
@@ -26,16 +26,16 @@ HEADリクエストへの応答、CONNECTメソッドへの応答、全ての1xx
 ほかのすべてのレスポンスにはメッセージが含まれるが、bodyの長さが0の場合もある。
 
 
-3.3.1　Transfer-Encodingについて
+### 3.3.1　Transfer-Encodingについて
 
-3.3.2　Content-Lengthについて
+### 3.3.2　Content-Lengthについて
 
 メッセージにTransfer-Encodingヘッダーがない場合、Content-Lengthヘッダーは、ペイロードボディの予想サイズを10進数のバイトで提供する。
 
 送信者は、Transfer-Encodingヘッダーフィールドを含むメッセージでContent-Lengthヘッダーフィールドを送信してはいけない。
 
 
-3.3.3　メッセージbodyの長さ
+### 3.3.3　メッセージbodyの長さ
 
 bodyの長さは、次のいずれかによって決定される。（優先順位順）
 
