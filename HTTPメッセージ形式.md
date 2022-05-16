@@ -1,5 +1,3 @@
-参考までにnotionのまとめたやつ貼っておきます。 [ネットワークはなぜ繋がるのか](https://cultured-cesium-f95.notion.site/341ca7306ad844a3b2367aadbb81dc46)
-
 # メッセージ形式
 参考: [RFC7230](https://tex2e.github.io/rfc-translater/html/rfc7230.html)  
 記法: [ABNF](https://ja.wikipedia.org/wiki/ABNF)  
