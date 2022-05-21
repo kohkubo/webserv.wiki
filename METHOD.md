@@ -42,5 +42,7 @@ a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise 
 キャッシュは、Cache-Controlヘッダーフィールド（[RFC7234]のセクション5.2）で特に示されていない限り、後続のGETおよびHEAD要求を満たすために使用できます（MAY）。
 
 # POST
+
+[RFC 7231: Semantics and Content](https://tex2e.github.io/rfc-translater/html/rfc7231.html) 
 - 4.3.3. POST
 - 3.1.1.5. Content-Type
