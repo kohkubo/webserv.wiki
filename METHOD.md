@@ -1,3 +1,4 @@
+# GET
 The GET method requests transfer of a current selected representation for the target resource.
 GETメソッドは、ターゲットリソースに対して現在選択されている表現の転送を要求します。
 
@@ -40,3 +41,6 @@ GETリクエストへの応答はキャッシュ可能です。
 a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise indicated by the Cache-Control header field (Section 5.2 of [RFC7234]).
 キャッシュは、Cache-Controlヘッダーフィールド（[RFC7234]のセクション5.2）で特に示されていない限り、後続のGETおよびHEAD要求を満たすために使用できます（MAY）。
 
+# POST
+- 4.3.3. POST
+- 3.1.1.5. Content-Type
