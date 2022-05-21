@@ -45,4 +45,5 @@ a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise 
 
 [RFC 7231: Semantics and Content](https://tex2e.github.io/rfc-translater/html/rfc7231.html) 
 - 4.3.3. POST
-- 3.1.1.5. Content-Type
+- 3.1.1. Processing Representation Data
+    - 3.1.1.5. Content-Type
