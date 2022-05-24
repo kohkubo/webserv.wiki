@@ -48,8 +48,8 @@ HTMLフォーム以外にもXMLHttpRequestを介したリクエストがある�
 - `application/x-www-form-urlencoded`  
 データをURLエンコード(`key=value&key=value`形式)して送信  
 英数字以外は%でエンコードされる, そのためバイナリデータには向かないとか(?)  
-htmlの<enctype>でcontent-typeを指定しないとデフォルトでこのtypeが選択される  
-<method>でGETを指定して送信するとターゲットURLの末尾に連結して(`URL?key=value&key=value`)リクエストされる
+htmlのenctypeでcontent-typeを指定しないとデフォルトでこのtypeが選択される  
+methodでGETを指定して送信するとターゲットURLの末尾に連結して(`URL?key=value&key=value`)リクエストされる
 - `multipart/form-data`  
 データを境界線(boundary)で区切ったマルチパートで送信  
 各パートは`Content-Disposition`でkeyとvalueが指定される
