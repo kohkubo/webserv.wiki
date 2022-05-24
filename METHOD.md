@@ -43,12 +43,12 @@ a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise 
 
 # POST
 ## [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST)
-クライアントは, HTMLフォームを介して3種類のcontent-typeでボディを送る  
-HTMLフォーム以外にもXMLHttpRequestを介したリクエストがあるらしいが詳細不明
+クライアントは, HTMLフォームを介して3種類のcontent-typeでボディを送信する  
+HTMLフォーム以外にもXMLHttpRequestを介したリクエストがあるらしいが詳細不明  
 - `application/x-www-form-urlencoded`  
 データをURLエンコード(`key=value&key=value`形式)して送信  
 英数字以外は%でエンコードされる, そのためバイナリデータには向かないとか(?)  
-htmlの<enctype>でcontent-typeを指定しなければデフォルトでこのtype  
+htmlの<enctype>でcontent-typeを指定しないとデフォルトでこのtypeが選択される  
 <method>でGETを指定して送信するとターゲットURLの末尾に連結して(`URL?key=value&key=value`)リクエストされる
 - `multipart/form-data`  
 データを境界線(boundary)で区切ったマルチパートで送信  
