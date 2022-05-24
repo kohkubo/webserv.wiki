@@ -42,6 +42,32 @@ a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise 
 キャッシュは、Cache-Controlヘッダーフィールド（[RFC7234]のセクション5.2）で特に示されていない限り、後続のGETおよびHEAD要求を満たすために使用できます（MAY）。
 
 # POST
+## [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST)
+HTMLフォームによって3種類のcontent-typeでボディが送られてくる  
+- `application/x-www-form-urlencoded`  
+'key=value&key=value'形式  
+英数字以外は%でエンコードされている  
+htmlの<enctype>でcontent-typeを指定しなければデフォルトでこのtype
+- `multipart/form-data`  
+指定された境界線(boundary)で区切られたボディが送られてくる  
+```
+// フィールド
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryO5quBRiT4G7Vm3R7
+```
+```
+// ボディ
+------WebKitFormBoundaryO5quBRiT4G7Vm3R7
+Content-Disposition: form-data; name="message"
+
+Hello
+------WebKitFormBoundaryO5quBRiT4G7Vm3R7
+Content-Disposition: form-data; name="file"; filename="a.txt"
+Content-Type: text/plain
+
+aaa
+------WebKitFormBoundaryO5quBRiT4G7Vm3R7--
+```
+
 
 [RFC 7231: Semantics and Content](https://tex2e.github.io/rfc-translater/html/rfc7231.html) 
 - 4.3.3. POST
