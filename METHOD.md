@@ -87,7 +87,8 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 
 ### 7.1.2. Location 抜粋
 201（Created）レスポンスの場合、Location値はリクエストによって作成されたプライマリリソースを指します。 3xx（リダイレクト）応答の場合、ロケーション値は、要求を自動的にリダイレクトするための優先ターゲットリソースを指します。  
-201（Created）応答のLocationヘッダーフィールドは、作成されたリソースに固有のURIを提供することになっています。
+201（Created）応答のLocationヘッダーフィールドは、作成されたリソースに固有のURIを提供することになっています。  
+`Location = URI-reference`
 
 ### 3.1.1. Processing Representation Data
     - 3.1.1.5. Content-Type
