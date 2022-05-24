@@ -50,6 +50,7 @@ HTMLフォームによって3種類のcontent-typeでボディが送られてく
 htmlの<enctype>でcontent-typeを指定しなければデフォルトでこのtype
 - `multipart/form-data`  
 指定された境界線(boundary)で区切られたボディが送られてくる  
+各パートは`Content-Disposition`でkeyとvalueが指定される
 ```
 // フィールド
 Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryO5quBRiT4G7Vm3R7
@@ -67,7 +68,8 @@ Content-Type: text/plain
 aaa
 ------WebKitFormBoundaryO5quBRiT4G7Vm3R7--
 ```
-
+- `text/plain`  
+そのまま形のデータ
 
 [RFC 7231: Semantics and Content](https://tex2e.github.io/rfc-translater/html/rfc7231.html) 
 - 4.3.3. POST
