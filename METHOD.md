@@ -91,4 +91,4 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 レスポンスヘッダー内に`Location = URI-reference`
 
 ### 3.1.1. Processing Representation Data
-    - 3.1.1.5. Content-Type
+- 3.1.1.5. Content-Type
