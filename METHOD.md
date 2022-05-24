@@ -43,13 +43,14 @@ a cache MAY use it to satisfy subsequent GET and HEAD requests unless otherwise 
 
 # POST
 ## [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST)
-HTMLフォームによって3種類のcontent-typeでボディが送られてくる  
+クライアントは, HTMLフォームを介して3種類のcontent-typeでボディを送る
 - `application/x-www-form-urlencoded`  
-'key=value&key=value'形式  
-英数字以外は%でエンコードされている  
-htmlの<enctype>でcontent-typeを指定しなければデフォルトでこのtype
+データをURLエンコード(`key=value&key=value`形式)して送信  
+英数字以外は%でエンコードされる, そのためバイナリデータには向かないとか(?)  
+htmlの<enctype>でcontent-typeを指定しなければデフォルトでこのtype  
+<method>でGETを指定して送信するとターゲットURLの末尾に連結して(`URL?key=value&key=value`)リクエストされる
 - `multipart/form-data`  
-指定された境界線(boundary)で区切られたボディが送られてくる  
+データを境界線(boundary)で区切ったマルチパートで送信  
 各パートは`Content-Disposition`でkeyとvalueが指定される
 ```
 // フィールド
@@ -69,7 +70,7 @@ aaa
 ------WebKitFormBoundaryO5quBRiT4G7Vm3R7--
 ```
 - `text/plain`  
-そのまま形のデータ
+データをプレーンテキストで送信
 
 [RFC 7231: Semantics and Content](https://tex2e.github.io/rfc-translater/html/rfc7231.html) 
 - 4.3.3. POST
