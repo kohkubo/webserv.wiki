@@ -17,7 +17,7 @@ dir
         autoindex on;
 }
 
-# これでも同じ結果だった(末尾/があるかないか)
+# これでも同じ結果だった(末尾/があるかないかの違い)
 location /dir/ {
         root /data;
         index  index.txt;
@@ -44,6 +44,13 @@ curl localhost:8080/dir/dir2/ -v
 ```shell
 location /dir {
         root /data;
+        index  index.txt;
+        autoindex on;
+}
+
+# これでも同じ結果だった(末尾/があるかないかの違い)
+location /dir {
+        root /data/;
         index  index.txt;
         autoindex on;
 }
