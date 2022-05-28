@@ -105,6 +105,8 @@ curl www.example.com -I
 curl www.example.com -v
 ## リクエストヘッダーのみ抽出 (全ての出力から'>'で始まる行のみ表示)
 curl example.com -v 2>&1 | grep -E '^>'
+## hostの指定
+curl localhost:8080 -H "Host: example.com"
 
 curl -v -H 'Content-Type: text/html' -d "name=test" localhost:5000 
 ```
