@@ -17,7 +17,7 @@ dir
         autoindex on;
 }
 
-# これでも同じ結果だった
+# これでも同じ結果だった(末尾/があるかないか)
 location /dir/ {
         root /data;
         index  index.txt;
