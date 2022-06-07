@@ -9,8 +9,10 @@ https://datatracker.ietf.org/doc/html/rfc2616 のサイトにあるRFCは最新�
 - RFCの文章構成・見るポイントを知る  
 [isocjp-ietf-study-20150701_hayashi_nishizuka.pdf](https://github.com/kohkubo/webserv/files/8452664/isocjp-ietf-study-20150701_hayashi_nishizuka.pdf)  
 
-- RFC内で使用されている構文の記法 ABNF  
-https://ja.wikipedia.org/wiki/ABNF
+- ABNF  
+https://ja.wikipedia.org/wiki/ABNF  
+[RFC 7230](https://datatracker.ietf.org/doc/html/rfc7230#section-3.2.6)
+
 
 - CGI RFC 日本語訳  
 [RFC 3875](https://tex2e.github.io/rfc-translater/html/rfc3875.html)  
