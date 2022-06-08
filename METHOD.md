@@ -96,3 +96,4 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 
 ### multipart/form-data  
 [RFC 7578](multipart/form-data)
+[stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)
