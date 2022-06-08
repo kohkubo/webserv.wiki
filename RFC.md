@@ -19,8 +19,6 @@ https://datatracker.ietf.org/doc/html/rfc2616 のサイトにあるRFCは最新�
 [RFC 7233: Range Requests](https://tex2e.github.io/rfc-translater/html/rfc7233.html)  
 [RFC 7234: Caching](https://tex2e.github.io/rfc-translater/html/rfc7234.html)  
 [RFC 7235: Authentication](https://tex2e.github.io/rfc-translater/html/rfc7235.html)  
-- multipart/form-data  
-[RFC 7578](multipart/form-data)
 
 - 旧 HTTP1.1 RFC 日本語訳  
 [RFC 2616](https://triple-underscore.github.io/rfc-others/RFC2616-ja.html)  
