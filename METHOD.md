@@ -90,10 +90,10 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 201（Created）応答のLocationヘッダーフィールドは、作成されたリソースに固有のURIを提供することになっています。  
 レスポンスヘッダー内に`Location = URI-reference`
 
-### 3.1.1. Processing Representation Data
-- 3.1.1.1. Media Type
-- 3.1.1.5. Content-Type
-
-### multipart/form-data  
-[RFC 7578](multipart/form-data)  
-[stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)  
+## multipart/form-data  
+- [RFC 7578](multipart/form-data)  
+- [stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)  
+- その他  
+[RFC 7231](https://tex2e.github.io/rfc-translater/html/rfc7231.html)  
+    - 3.1.1.1. Media Type
+    - 3.1.1.5. Content-Type
