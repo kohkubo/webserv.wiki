@@ -93,3 +93,6 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 ### 3.1.1. Processing Representation Data
 - 3.1.1.1. Media Type
 - 3.1.1.5. Content-Type
+
+### multipart/form-data  
+[RFC 7578](multipart/form-data)
