@@ -95,5 +95,5 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 - 3.1.1.5. Content-Type
 
 ### multipart/form-data  
-[RFC 7578](multipart/form-data)
-[stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)
+[RFC 7578](multipart/form-data)  
+[stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)  
