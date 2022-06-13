@@ -92,7 +92,7 @@ POSTリクエストを正常に処理した結果、1つ以上のリソースが
 
 ## multipart/form-data  
 - [RFC 7578](https://tex2e.github.io/rfc-translater/html/rfc7578.html)  
-- [stack overflow](https://stackoverflow.com/questions/4526273/what-does-enctype-multipart-form-data-mean)  
+- [RFC 2046](http://www.t-net.ne.jp/~cyfis/rfc/mime/rfc2046_ja-2.html#INDEX_5_1)  
 - その他  
 [RFC 7231](https://tex2e.github.io/rfc-translater/html/rfc7231.html)  
     - 3.1.1.1. Media Type
