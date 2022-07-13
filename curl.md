@@ -107,6 +107,8 @@ curl www.example.com -v
 curl example.com -v 2>&1 | grep -E '^>'
 ## hostの指定
 curl localhost:8080 -H "Host: example.com"
+## 生のデータ(chunkを整形する前)を取得する(chunkは16進ということに注意)  
+curl -v --raw localhost:8080/cgi-bin/cgi_test/add_header.py
 
 curl -v -H 'Content-Type: text/html' -d "name=test" localhost:5000 
 ```
